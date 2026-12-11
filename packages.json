@@ -80,5 +80,10 @@
 	{
     "package": "expmAction",
 	"url": "https://github.com/dsjohnson/expmAction"
+    },
+	{
+    "package": "ctmcCore",
+    "url": "https://github.com/bmcclintock/ctmcCore"
     }
+
 ]
